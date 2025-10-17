@@ -1,0 +1,47 @@
+# Syntax Coloring Map For MDM556Motor
+# Datatypes (KEYWORD1)
+MDM556Motor	KEYWORD1
+
+# Methods and Functions (KEYWORD2)
+begin	KEYWORD2
+enable	KEYWORD2
+disable	KEYWORD2
+setDirection	KEYWORD2
+toggleDirection	KEYWORD2
+setClockWise	KEYWORD2
+getClockWise	KEYWORD2
+setClockWiseDirection	KEYWORD2
+setPulseWidth	KEYWORD2
+getPulseWidth	KEYWORD2
+step	KEYWORD2
+moveToPosition	KEYWORD2
+moveRelative	KEYWORD2
+moveWithAcceleration	KEYWORD2
+moveToPositionWithAcceleration	KEYWORD2
+pulseForward	KEYWORD2
+pulseReverse	KEYWORD2
+pulseAlternating	KEYWORD2
+setSpeed	KEYWORD2
+setRPM	KEYWORD2
+setAcceleration	KEYWORD2
+setMaxSpeed	KEYWORD2
+run	KEYWORD2
+stop	KEYWORD2
+isRunning	KEYWORD2
+getCurrentPosition	KEYWORD2
+isMotorEnabled	KEYWORD2
+getCurrentDirection	KEYWORD2
+getRemainingSteps	KEYWORD2
+resetPosition	KEYWORD2
+setPosition	KEYWORD2
+setMicrostepping	KEYWORD2
+getStepsPerRevolution	KEYWORD2
+getCurrentSpeed	KEYWORD2
+getMaxSpeed	KEYWORD2
+
+# Constants (LITERAL1)
+IDLE	LITERAL1
+STEPPING	LITERAL1
+POSITIONING	LITERAL1
+PULSING_FORWARD	LITERAL1
+PULSING_REVERSE	LITERAL1
